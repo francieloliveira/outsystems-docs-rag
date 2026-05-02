@@ -1,0 +1,12 @@
+# RAG OutSystems — dependências
+# Instale com: pip install -r requirements.txt
+
+chromadb    # vector store
+pyyaml      # parsing do frontmatter YAML
+requests    # chamadas HTTP ao Ollama (embeddings + geração)
+
+# Nota: embeddings e geração são feitos via Ollama (http://localhost:11434)
+# Não é necessário instalar torch, transformers ou sentence-transformers.
+# Modelos necessários no Ollama:
+#   ollama pull nomic-embed-text   (embeddings)
+#   ollama pull mistral            (geração de respostas)
